@@ -1,0 +1,64 @@
+# ---- Java build output ----
+*.class
+out/
+bin/
+build/
+dist/
+target/
+classes/
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# ---- IDEs ----
+.idea/
+*.iml
+*.ipr
+*.iws
+nbproject/private/
+nbproject/
+nbbuild/
+nbdist/
+.nb-gradle/
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*~
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.bak
+
+# ---- Environment & secrets ----
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+google-services.json
+GoogleService-Info.plist
+
+# ---- Local data ----
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
